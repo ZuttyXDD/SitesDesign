@@ -1,10 +1,5 @@
 # PROMPT MESTRE --- TEMPLATE PROFISSIONAL DE LOJA ONLINE DEMONSTRATIVA
 
-> **Instrução de uso:** copie todo este documento e forneça-o à IA
-> responsável por desenvolver o site. As capturas de tela fornecidas
-> pelo usuário devem ser consideradas referências visuais de composição
-> e experiência, não arquivos para copiar literalmente.
-
 ------------------------------------------------------------------------
 
 ## 1. Missão e objetivo
